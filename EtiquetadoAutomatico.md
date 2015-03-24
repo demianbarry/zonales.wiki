@@ -1,6 +1,6 @@
 # Introducción
 
-El etiquetado automático (autotagging) se ofrece en Zonales como un modo de colaborar con la carga de contenido. El objetivo fundamental es que tanto en la carga manual de contenidos como en su incorporación automática mediante medios de sindicación (Atom, RSS, etc.) el editor cuente con opciones de tags sugeridas por el sistema.
+El etiquetado **automático** (autotagging) se ofrece en Zonales como un modo de colaborar con la carga de contenido. El objetivo fundamental es que tanto en la carga manual de contenidos como en su incorporación automática mediante medios de sindicación (Atom, RSS, etc.) el editor cuente con opciones de tags sugeridas por el sistema.
 
 # Funcionamiento
 
